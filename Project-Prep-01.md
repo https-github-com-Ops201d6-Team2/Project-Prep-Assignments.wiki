@@ -93,8 +93,8 @@
     - We have created an organization and everyone has received and accepted an invite with admin privileges.
 
 - **What is your Git flow?**
-    - As we complete different phases of our individual reponsibilities we will update the repository and notify teammates.
-
+    - 
+- As we complete different phases of our individual reponsibilities we will update the repository and notify teammates.
 
 - **Will you be using a PR review workflow? If so, consider:**
     - **How many people must review a PR?**
